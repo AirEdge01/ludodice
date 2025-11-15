@@ -1,0 +1,35 @@
+.dice-container {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background-color: green;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.dice-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.dices {
+  width: 150px;
+  height: 150px;
+  transition: transform 0.8s ease;
+}
+
+.rolling {
+  animation: roll 0.8s ease;
+}
+
+@keyframes roll {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
